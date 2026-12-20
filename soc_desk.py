@@ -26,4 +26,11 @@ if employee_number:
 else:
     print("Group B")
 
-
+print(employee, username, failed_attempts, convert, both, check)
+employee_id = "GH-2026-0457"
+department_code = employee_id[:2]
+year = employee_id.split("-")[1]
+number = employee_id[8:12]
+last = employee_id[-1]
+masked_username = username[:2] + "***"
+print(f"Report => | Department Code:{department_code} | Year:{year} | Number:{number} | Last Character:{last} | Username:{masked_username}")
