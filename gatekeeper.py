@@ -37,3 +37,20 @@ if grant_access == True:
 else:
     print("!!!Access Denied")
 
+code = "SRV-ACC-2026-014"
+typo = code[4:7]
+year = code[8:12]
+id_number = code[-3]
+print(f"|The Full Code:{code} |Type:{typo}|Year:{year}|Id Number:{id_number}|")
+
+ticket = int(input("Enter Your Ticket Number: "))
+
+if ticket % 2 == 0:
+    team = "Team A"
+else:
+    team = "Team B"
+print(team)
+
+
+
+
