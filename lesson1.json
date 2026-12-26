@@ -1,0 +1,24 @@
+{"server_name": "interstellar 101",
+"port": 12,
+"is_service": true,
+"open_ports": [22, 80, 443],
+"tools": ["linux", "python", "vim"],
+"security": { 
+    "firewall_enabled": true,
+    "ssh_key_only": true,
+    "max_login_attempt": 3
+ },
+ "users": [
+    { 
+        "username": "Accuracy",
+        "role": "admin"
+
+    },
+    { 
+        "username": "mike",
+        "role": "admin"
+
+    }
+
+ ]
+}

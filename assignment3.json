@@ -1,0 +1,18 @@
+{
+       "service": "MTN",
+	"environment": {
+		"region": "i dont know",
+		"tls_enabled": true,
+		"nodes": [
+			{
+			"host": "kepla 500",
+		        "open_ports": [20, 50, 6, 9],
+		"maintenance_window": null
+			},
+			{"host": "mars 105",                              "open_ports": [8, 0, 6, 7],
+			                "maintenance_window": null
+			}
+		]
+	}
+}
+	
