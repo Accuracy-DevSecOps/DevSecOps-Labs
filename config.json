@@ -1,0 +1,23 @@
+[ 
+      {
+    "server": 1,
+    "name": "kepla 205",
+    "port": [22, 50, 7],
+    "tls": true
+    },
+    {
+        "server": 2,
+        "name": "moonlight",
+        "port": [55, 545,5581],
+        "tls": false
+
+    },
+    {
+        "server": 3,
+        "name": "Jupiter 102",
+        "port": [44, 554, 8080],
+        "tls": true
+
+    }
+
+]
