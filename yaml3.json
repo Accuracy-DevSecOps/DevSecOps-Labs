@@ -1,0 +1,23 @@
+{
+  "service": "MTN",
+  "nodes": [
+    {
+      "host": "sun",
+      "port": [
+        55,
+        89,
+        6
+      ]
+    },
+    {
+      "host": "jupita",
+      "port": [
+        7,
+        4,
+        67
+      ]
+    }
+  ],
+  "script_starting": "My name is Acccuracy\ni am from Ghana\nand i am happy.\n",
+  "script_last": "My name is Acccuracy i am from Ghana and i am happy\n"
+}

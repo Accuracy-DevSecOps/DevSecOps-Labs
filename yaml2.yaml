@@ -1,0 +1,15 @@
+#My Secound Yaml File hohoho
+
+student: Accuracy
+tools:
+  - pens
+  - bag
+  - rule
+  - books
+completed_school:
+  - class: class 3
+    passed: true
+    failed: null
+  - class: class 2
+    failed: false
+    passed: true
