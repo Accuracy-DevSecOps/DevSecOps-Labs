@@ -1,8 +1,8 @@
 ip_address = input("Enter IP Address: ")
 port_number = int(input("What Is The Port Number?: "))
-protocol = input("Enter TCP Or UDP: ").strip().upper()=="UDP"
-encrypted = input("Did You Encrypted?  yes/no: ").lowwer().strip()=="yes"
-trusted_ip = input("Trusted Ip yes/no: ").strip().lowwer()=="yes"
+protocol = input("Enter TCP Or UDP: ").strip().upper()
+encrypted = input("Did You Encrypted?  yes/no: ").lower().strip()=="yes"
+trusted_ip = input("Trusted Ip yes/no: ").strip().lower()=="yes"
 
 threat_score = 0
 instant_drop = False
