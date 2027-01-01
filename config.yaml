@@ -1,0 +1,27 @@
+servers:
+- server: 1
+  name: kepla 464
+  port:
+    - 45
+    - 646
+    - 8080
+  tls: true
+
+- server: 2
+  name: jupitar 404
+  port:
+  - 80
+  - 665
+  - 8080
+  tls: false
+
+- server: 3
+  name: midnight 5
+  port:
+  - 10
+  - 155
+  - 8080
+  tls: true
+
+
+
