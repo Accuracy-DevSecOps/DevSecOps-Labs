@@ -1,0 +1,24 @@
+{
+	"status": "success",
+	"student": {
+	 "name": "Accuracy",
+	   "username": "accuracy@json.com",
+	    "active": true
+	},
+	
+		"courses":[
+	
+		{	"code": "python",
+			"title": "senior",
+			"credits": 78,
+		        "topics":[ "maths", "english", "science"] 
+		},	
+		{
+			"code": "javascript",
+		        "title": "jenior",
+		        "topics":[ "maths", "english", "science"],	           "credits": 86
+		}
+		],
+	        	"next_exam": null
+	
+	}

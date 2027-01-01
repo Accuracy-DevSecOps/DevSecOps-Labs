@@ -1,0 +1,11 @@
+  defaults: &emulator_defaults
+    renderer: "vulkan"
+    upscale: "2x"
+    cheats: false
+
+  profiles:
+    psp: *emulator_defaults
+    ps2:
+      <<: *emulator_defaults
+      upscale: "3x"
+      widescreen: true

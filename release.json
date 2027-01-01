@@ -1,0 +1,23 @@
+{
+	"project": "termux-helper",
+	"channel": "stable",
+	"maintainer": {
+		"name": "Accuracy",
+		"handle": "accuracy@json.com",
+		"verified": true
+	},
+	"builds": [ {
+		"arch": "nemises",
+		"size_mb": 57,
+		"checksum_verified": true,
+		"features": [ "man", "woman", "baby" ]
+	},
+	{
+		 "arch": "nemises5",
+                   "size_mb": 89,
+						                "checksum_verified": false,                                 "features": [ "fast", "best", "reliable" ],
+								   "rollback_version": null
+	}
+	]
+}
+

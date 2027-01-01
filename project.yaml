@@ -1,0 +1,17 @@
+# This File Is For Small Python Tool Project
+setup_steps: 
+  |
+    updating packages,
+    installing dependencies,
+    and running a script.
+
+summary:
+  >
+    updating packages, installing dependencies, and running a script. "Older men declare war, But it's youth that must fight and die".
+
+tags: [ "termux", "python", "javascript"]
+modules:
+  - "white"
+  - "black"
+  - "green"
+

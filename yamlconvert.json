@@ -1,0 +1,11 @@
+{
+	  "app": {
+		      "name": "Termux Toolkit",
+		       "version": "1.0",
+		      "debug": false,
+		      "pin": "007",
+		      "aliases": ["linux", "git"],
+		     "backup_tags": ["linux", "git"]
+					    }
+}
+

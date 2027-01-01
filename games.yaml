@@ -1,0 +1,12 @@
+  defaults: &default_settings
+    resolution: "1280x720"
+    fps_limit: 30
+    subtitles: true
+ 
+  games:
+    hitman: *default_settings
+    gta_sa:
+      <<: *default_settings
+      fps_limit: 60
+      modded: true
+
